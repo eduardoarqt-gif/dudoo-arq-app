@@ -1,0 +1,16 @@
+{
+  "name": "Dudoo Web",
+  "short_name": "Dudoo",
+  "description": "Hoje, projetos, portal do cliente e financeiro do escritório.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EFEEEA",
+  "theme_color": "#EFEEEA",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
