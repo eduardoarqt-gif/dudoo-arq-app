@@ -1,5 +1,5 @@
-/* Dudoo Web — LEVANTAMENTO DE OBRA, MODO DESENHO em TELA CHEIA (03/12/2026). Overlay limpo (como `#medida`/`med-ver`): só a ferramenta e uma barra mínima — Salvar, Voltar (sai guardando o
-   rascunho), Descartar (apaga o rascunho) e Reiniciar (limpa o desenho). O rascunho é guardado no aparelho a cada mudança (`lev.local.rasc[ambiente]`) e reaberto de onde parou.
+/* Dudoo Web — LEVANTAMENTO DE OBRA, MODO DESENHO em TELA CHEIA (03/12/2026). Overlay limpo (como `#medida`/`med-ver`): só a ferramenta e uma barra mínima — Salvar (sai guardando o
+   rascunho), Finalizar (grava no ambiente e encerra), Descartar (apaga o rascunho) e Reiniciar (limpa o desenho). O rascunho é guardado no aparelho a cada mudança (`lev.local.rasc[ambiente]`) e reaberto de onde parou.
    Toque, dedo ou Apple Pencil: tudo por pointer events; a página de baixo não rola. Geometria e cotas pendentes: levantamento.js (espelho do Arq). */
 "use strict";
 
